@@ -1,0 +1,8 @@
+# Compiled binaries
+orbweaver
+orbweaver.exe
+*.test
+
+# Crawl output files
+output/*
+!output/.gitkeep
