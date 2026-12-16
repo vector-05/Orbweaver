@@ -1,2 +1,2 @@
 # Orbweaver
-Web crawler in Go.
+Concurrent Web crawler in Go.
